@@ -1,0 +1,28 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Zero Team USA",
+  "system": "Arcade",
+  "type": "recomp",
+  "project": "Zero Team USA for ROG Ally",
+  "status": "playable",
+  "targets": [
+    "Linux"
+  ],
+  "original": {
+    "region": "USA"
+  },
+  "approach": "Statically translates the V30 game program to x86-64 and uses the FBNeo Seibu board devices.",
+  "maintainers": [
+    {
+      "name": "Cyberbonzo",
+      "link": "https://github.com/Cyberbonzo"
+    }
+  ],
+  "links": [
+    {
+      "label": "FBNeo",
+      "url": "https://github.com/finalburnneo/FBNeo"
+    }
+  ],
+  "notes": "Requires the zeroteam set. A single-player run covered all six stages, bosses, bonus rounds and credits. Co-op still needs a full campaign test."
+}
